@@ -107,6 +107,11 @@ POST /api/login
             <td>LoginFailed</td>
             <td>로그인에 실패하였습니다.</td>
         </tr>
+        <tr>        
+            <td>Bad Request(400)</td>
+            <td>PatientIdNotFound</td>
+            <td>일치하는 partient Id를 찾을수 없습니다.</td>
+        </tr>
     </tbody>
 </table>
 
