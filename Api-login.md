@@ -48,7 +48,7 @@ POST /api/login
             <td>password</td>
             <td>
                 <p>
-                    <b>password</b> <br />
+                    <b>String</b> <br />
                     유저 이름에 해당하는 비밀번호입니다.
                 </p>                                  
             </td>
