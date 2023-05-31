@@ -1,4 +1,4 @@
-# Sensor Data Post
+# Create Loggind Id
 
 측정 고유 Id를 가져옵니다.
 
