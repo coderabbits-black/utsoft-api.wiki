@@ -51,3 +51,60 @@ POST /api/files
 
 성공하면 이 메서드는 ok 상태를 반환합니다.
 
+## Errors
+
+요청에 실패하면 응답으로 아래의 오류 메세지를 다음 구조로 반환합니다.
+
+<table>
+    <thead>
+        <tr>
+            <th>오류 유형</th>
+            <th>오류 세부정보</th>
+            <th>설명</th>
+        </tr>
+    </thead>
+    <tbody>     
+        <tr>        
+            <td>Bad Request(400)</td>
+            <td>PatientIdNotFound</td>
+            <td>일치하는 partient Id를 찾을수 없습니다.</td>
+        </tr>       
+    </tbody>
+</table>
+
+```js
+{
+    "error": String,     
+    "message": String,
+}
+```
+#### Properties
+
+다음 표는 오류에 나타나는 속성을 정의합니다.
+<table>
+    <thead>
+        <tr>
+            <th colspan=2>Parameters</th>         
+        </tr>
+    </thead>
+    <tbody>     
+        <tr>
+            <td>error</td>
+            <td>
+                <p>
+                    <b>String</b> <br />
+                    에러 식별 메세지입니다. 예를 들면 환자를 찾을수 없을시 "PatientIdNotFound"가 반환됩니다.
+                </p>                                  
+            </td>
+        </tr>
+        <tr>        
+            <td>message</td>
+            <td>
+                <p>
+                    <b>String</b> <br />
+                    에러를 설명하는 메세지입니다.
+                </p>                                  
+            </td>
+        </tr>
+    </tbody>
+</table>
