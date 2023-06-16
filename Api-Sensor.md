@@ -190,7 +190,7 @@ POST /api/sensor
         "type": Number,
         "results": [{
             "createTime": Datetime,
-            "value": Number,       
+            "value": Number[],
         ]}
     }]
 }
