@@ -40,10 +40,7 @@ POST /api/files
 
 ```js
 {
-  "files": [{
-    "name": String,
-    "data": Base64String
-  }] 
+  "files": IFormFile
 }
 ```
 
