@@ -40,7 +40,7 @@ POST /api/files
 
 ```js
 {
-  "files": IFormFile
+  "files": IFormFile[]
 }
 ```
 
