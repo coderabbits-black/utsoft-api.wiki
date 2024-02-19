@@ -71,8 +71,8 @@ POST /api/files
 
 ```js
 {
-    "error": String,     
-    "message": String,
+    "error": String,
+    "message": String
 }
 ```
 #### Properties
